@@ -1,3 +1,5 @@
+Last updated: 2026-12-24
+
 # مكتبة abstract_bots للغة APL
 
 مكتبة abstract_bots للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `abstract_bots`.
